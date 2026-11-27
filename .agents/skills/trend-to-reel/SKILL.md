@@ -15,7 +15,7 @@ Goal: one Draft video per run, as a PR. Done when the PR is open, the MP4 is upl
 
 ## 2. Watch
 
-- Use `/watch <link>` (claude-video plugin) on the best 3.
+- Use the `watch` skill (`.claude/skills/watch`, from bradautomates/claude-video, MIT) on the best 3.
 - If Instagram blocks the download, find the same trend on YouTube Shorts and watch that.
 - Note: hook, structure, pacing, text style, why it works.
 
