@@ -1,3 +1,14 @@
 {
-  "outputStyle": "ELI5"
+  "extraKnownMarketplaces": {
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    }
+  },
+  "outputStyle": "ELI5",
+  "enabledPlugins": {
+    "mattpocock-skills@mattpocock": true
+  }
 }
